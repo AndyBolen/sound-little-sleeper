@@ -1,5 +1,5 @@
 {
   "redirects": [
-    { "source": "/:path((?!assets/|pdfs/|resources/|index\\.html$|manifest\\.webmanifest$|sw\\.js$|favicon\\.ico$).+)", "destination": "/", "permanent": false }
+    { "source": "/:path((?!assets/|resources/|index\\.html$|manifest\\.webmanifest$|sw\\.js$|favicon\\.ico$).+)", "destination": "/", "permanent": false }
   ]
 }
